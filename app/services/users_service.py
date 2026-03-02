@@ -7,7 +7,8 @@ def create_user(user: UserCreate) -> UserResponse:
     new_user = {
         "id": len(fake_db) + 1,
         "name": user.name,
-        "email": user.email
+        "email": user.email,
+        "phone": user.phone
     }
     fake_db.append(new_user)
     return new_user
